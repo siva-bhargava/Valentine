@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kosuru Siva Bharghav Raju</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #ffcccc, #ffe6f0);
+      text-align: center;
+      color: #333;
+    }
+
+    header {
+      padding: 30px;
+      background: #ff99cc;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 45px;
+      margin: 0;
+    }
+
+    section {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255,255,255,0.85);
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    section h2 {
+      font-size: 30px;
+      color: #cc0066;
+      margin-bottom: 15px;
+    }
+
+    section p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    ul li::before {
+      content: "❤️ ";
+      color: #ff3366;
+    }
+
+    .valentine {
+      margin-top: 40px;
+    }
+
+    .valentine h2 {
+      font-size: 28px;
+      color: #ff3366;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #yesBtn {
+      background: #ff6699;
+      color: white;
+    }
+
+    #yesBtn:hover {
+      background: #ff3366;
+    }
+
+    #noBtn {
+      background: #999;
+      color: white;
+    }
+
+    #noBtn:hover {
+      background: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💖 Be My Valentine 💖</h1>
+  </header>
+
+  <section>
+    <h2>My profile</h2>
+    <p>Hello! I am Kosuru Venkata Siva Bharghav Raju. I enjoy meaningful conversations, laughter, and creating memories. I value honesty, kindness, and fun in relationships.</p>
+
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>Playing cricket with friends</li>
+      <li>Exploring new places and cultures</li>
+      <li>Listening to music and singing</li>
+      <li>Spending time with loved ones</li>
+      <li>Gaming for relaxation</li>
+    </ul>
+
+    <h2>About Me</h2>
+    <ul>
+      <li>Friendly and approachable</li>
+      <li>Honest and trustworthy</li>
+      <li>Good sense of humor</li>
+      <li>Supportive and caring</li>
+      <li>Optimistic and enthusiastic</li>
+    </ul>
+
+    <div class="valentine">
+      <h2>Will you be my Valentine? 💘</h2>
+      <div class="buttons">
+        <button id="yesBtn">Yes 💕</button>
+        <button id="noBtn">No 💔</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById("yesBtn").addEventListener("click", () => {
+      alert("Yay! 💖 You said YES! 🎉");
+    });
+
+    document.getElementById("noBtn").addEventListener("click", () => {
+      alert("Oh no 💔 Maybe next time...");
+    });
+  </script>
+</body>
+</html>
